@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fares Bouziane | CS & AI Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="logo">FARES BOUZIANE</span>
+            <div class="nav-links">
+                <a href="#main">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#creative">Museum</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main" class="container">
+        <!-- HEADER SECTION -->
+        <section class="profile-header">
+            <div class="profile-pic">
+                <img src="id-pic.jpg" alt="Fares Bouziane">
+            </div>
+            <div class="profile-intro">
+                <h1>Fares Bouziane.</h1>
+                <h2>CS & AI Engineer</h2>
+                <p>Master's Student at USTHB Algiers. specialized in bridging complex AI backend logic with high-end visual storytelling.</p>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE & TABS -->
+        <section class="tabs-section">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('experience')">Experience</button>
+                <button class="tab-btn" onclick="openTab('education')">Education</button>
+                <button class="tab-btn" onclick="openTab('skills')">Technical Skills</button>
+            </div>
+
+            <div class="tab-viewport">
+                <!-- EXPERIENCE TAB -->
+                <div id="experience" class="tab-content active">
+                    <div class="exp-item">
+                        <div class="exp-meta"><strong>Junior Developer (Freelance)</strong> <span>April 2025 — Present</span></div>
+                        <p>Developing scalable web and mobile applications using Python and React.js. Focused on performance optimization and user-centric design for international clients.</p>
+                    </div>
+                    <div class="exp-item">
+                        <div class="exp-meta"><strong>Data Manager (AIESEC)</strong> <span>Aug 2024 — Mar 2025 (8 months)</span></div>
+                        <p>Led data management cycles and educational programs. Streamlined operational processes and mentored a team of 10+ members to improve overall performance and output.</p>
+                    </div>
+                    <div class="exp-item">
+                        <div class="exp-meta"><strong>Junior Member (AIESEC)</strong> <span>Feb 2024 — Aug 2024 (6 months)</span></div>
+                        <p>Handled data preparation tasks and solved basic technical roadblocks while assisting the marketing department in event coordination.</p>
+                    </div>
+                </div>
+
+                <!-- EDUCATION TAB -->
+                <div id="education" class="tab-content">
+                    <div class="exp-item">
+                        <div class="exp-meta"><strong>Master’s in Artificial Intelligence</strong> <span>2023 — Current</span></div>
+                        <p>University Houari Boumediene (USTHB). Specialized in Machine Learning, Computer Vision, and Data Engineering.</p>
+                    </div>
+                    <div class="exp-item">
+                        <div class="exp-meta"><strong>Bachelor’s in Computer Science</strong> <span>2020 — 2023</span></div>
+                        <p>USTHB. Core modules in Software Engineering, Mobile Development, and Database Systems.</p>
+                    </div>
+                </div>
+
+                <!-- SKILLS TAB -->
+                <div id="skills" class="tab-content">
+                    <div class="skills-grid">
+                        <div class="skill-cat"><strong>Languages:</strong> Python, C#, Java, Dart, JavaScript</div>
+                        <div class="skill-cat"><strong>Web:</strong> React.js, HTML5, CSS3, SQL</div>
+                        <div class="skill-cat"><strong>Creative:</strong> After Effects, Blender, Photoshop, Unity</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="creative-sep"></div>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">Main Projects</h2>
+
+            <!-- Project 1 -->
+            <div class="project-block">
+                <div class="slider">
+                    <img src="barber1.png" alt="Barber Booking 1">
+                    <img src="barber2.png" alt="Barber Booking 2">
+                </div>
+                <div class="project-info">
+                    <h3>Barber Shop Booking</h3>
+                    <p>A Full-stack Vercel-deployed platform. Features an admin dashboard for barber availability and a client-facing booking engine with real-time updates.</p>
+                    <a href="https://barber-shop-booking-for-client-admi-three.vercel.app/book" class="link">Live Link ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-block">
+                <div class="slider">
+                    <img src="dentist1.png" alt="Dentist Shop">
+                    <img src="dentist2.png" alt="Dentist UI">
+                </div>
+                <div class="project-info">
+                    <h3>Medical Equipment E-Shop</h3>
+                    <p>Professional E-commerce site for dental products. Integrated payment flows and inventory management for B2B medical supply chains.</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-block">
+                <div class="slider">
+                    <img src="health1.png" alt="PFE App">
+                    <img src="health2.png" alt="PFE Dashboard">
+                </div>
+                <div class="project-info">
+                    <h3>Healthcare Mobile App (PFE)</h3>
+                    <p>Graduation project built with <strong>Flutter and Dart</strong>. A complete hospital management system for patient records, appointment scheduling, and doctor coordination.</p>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-block">
+                <div class="slider">
+                    <img src="game1.jpeg" alt="Game Env">
+                    <img src="game2.png" alt="Game Character">
+                </div>
+                <div class="project-info">
+                    <h3>Unity 3D Adventure</h3>
+                    <p>C# scripted adventure game. Features low-poly environments and assets sculpted in <strong>Blender</strong>. Integrated physics and custom AI enemy patterns.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+<section id="creative" class="museum-area">
+    <div class="container">
+        <h2 class="museum-title" style="text-align: center; margin-bottom: 50px; font-weight: 900; font-size: 2.5rem;">Creative Museum</h2>
+        
+        <div class="museum-grid">
+            
+            <!-- Square 1 -->
+            <div class="museum-item-wrapper">
+                <div class="museum-square">
+                    <div class="square-slider">
+                        <img src="illu.png">
+                    </div>
+                    <div class="label">Illustrator</div>
+                </div>
+                <p class="museum-desc">Graphic assets and vector branding designed for <strong>AIESEC</strong>.</p>
+            </div>
+
+            <!-- Square 2 -->
+            <div class="museum-item-wrapper">
+                <div class="museum-square">
+                    <div class="square-slider">
+                        <img src="3d_design.png"><img src="3d-design2.png">
+                    </div>
+                    <div class="label">3D Design</div>
+                </div>
+                <p class="museum-desc">High-quality environmental modeling created in <strong>Blender</strong>.</p>
+            </div>
+
+            <!-- Square 3 -->
+            <div class="museum-item-wrapper">
+                <div class="museum-square">
+                    <div class="square-slider">
+                        <img src="marketing1.png">
+                    </div>
+                    <div class="label">Marketing</div>
+                </div>
+                <p class="museum-desc">AIESEC social media posts made by me using <strong>Illustrator and Canva</strong>.</p>
+            </div>
+
+            <!-- Square 4 -->
+            <div class="museum-item-wrapper">
+                <div class="museum-square video-square">
+                    <video autoplay muted loop playsinline src="chess.mp4"></video>
+                    <div class="label">Motion</div>
+                </div>
+                <p class="museum-desc">3D Animation and motion graphics for visual storytelling.</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+<footer class="main-footer">
+    <div class="container">
+        <hr class="divider">
+        <div class="footer-content">
+            <div class="footer-left">
+                <p>© 2025 Fares Bouziane</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/faresbouziane" target="_blank">GitHub</a>
+                <a href="https://wa.me/213798811040" target="_blank">WhatsApp</a>
+                <a href="https://www.instagram.com/_faresbzchicho_/?hl=en" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </div>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
